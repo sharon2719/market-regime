@@ -1,0 +1,15 @@
+Date: 2026-03-09 00:00:00
+Regime: Choppy (100.0% confidence)
+
+**Daily Market Intelligence Digest**
+
+1. **Regime Interpretation**: The current "Choppy" regime indicates a market with high volatility and no clear direction. Historically, choppy regimes last for 10-20 trading days, with a high likelihood of whipsaws and false breakouts. The 100% confidence level suggests a strong signal.
+
+2. **Risk Stance**: Risk-off. The negative return_5d (-0.011886) and return_20d (-0.018044) suggest a bearish short-term trend. Additionally, the momentum_50d (-0.013936) is negative, indicating downward momentum.
+
+3. **3 Things to Watch**:
+	* **Volatility**: Monitor vol_20d (0.117202) and vol_60d (0.114697) for signs of increasing or decreasing volatility, which may indicate a regime shift.
+	* **Momentum Crossover**: Watch for a potential crossover between momentum_50d (-0.013936) and momentum_200d (0.036190), which could signal a change in trend.
+	* **Return_60d**: Keep an eye on return_60d (-0.004057) to see if it turns positive, which could indicate a shift towards a more bullish regime.
+
+4. **Suggested Positioning**: Consider a defensive asset allocation, with a bias towards fixed income and cash. The choppy regime and negative short-term returns suggest reducing exposure to equities and increasing hedging strategies.
